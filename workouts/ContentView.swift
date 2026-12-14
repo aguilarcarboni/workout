@@ -22,9 +22,9 @@ struct ContentView: View {
             }
             .tag(1)
             
-            HealthMetricsView()
+            NutritionView()
             .tabItem {
-                Label("Metrics", systemImage: "heart.text.square")
+                Label("Nutrition", systemImage: "fork.knife")
             }
             .tag(2)
         }
